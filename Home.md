@@ -1,7 +1,7 @@
 Welcome to the connect-your-tribe-profile-card wiki!
 
 # Scroll door de wiki heen
-* [1. Analyse🔎]()
+* [1. Analyse🔎](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/1. Analyse🔎)
 * [2. Ontwerpen✏️]()
 * [3. Bouwen🛠️]()
 * [4. Testen🧪]()
