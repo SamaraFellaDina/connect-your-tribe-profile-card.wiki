@@ -5,6 +5,7 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 * Instructies gelezen
 * Instructies uitgevoerd.
 * Workshop van Justus gevolgd.
+* Data in [https://whois.fdnd.nl/](https://whois.fdnd.nl/) geplaatst
 
 ```json
 {"data":
