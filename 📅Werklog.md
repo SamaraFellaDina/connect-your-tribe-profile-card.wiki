@@ -23,3 +23,6 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 "squad_id":0,
 "custom":""}}
 ```
+
+* Aan de volgende stappen gewerkt
+  * [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
