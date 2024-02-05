@@ -1,3 +1,11 @@
+# 🐌Week 1
+## 📅05-02-24
+Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en werken met `Node.js`.
+### Wat heb je allemaal gedaan vandaag?
+* Instructies gelezen
+* Instructies uitgevoerd.
+* Workshop van Justus gevolgd.
+
 ```json
 {"data":
 {"id":73,"name":"Sammy",
