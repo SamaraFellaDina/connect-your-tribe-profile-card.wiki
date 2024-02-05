@@ -24,6 +24,8 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 "custom":""}}
 ```
 
-* Aan de volgende stappen gewerkt
+* Aan de volgende stap gewerkt
   * [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
-  * [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json)
+  
+* Deze stappen geanalyseerd
+  * * [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json)
