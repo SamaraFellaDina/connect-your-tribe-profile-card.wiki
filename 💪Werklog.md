@@ -31,4 +31,4 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
   * [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json)
 
 #### Wat heb je in je wiki gedocumenteerd?
-* Ik heb in [Bouwen]() vertelt over de eerste stap die ik heb gemaakt [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
+* Ik heb [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node) gedocumenteerd in [Bouwen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
