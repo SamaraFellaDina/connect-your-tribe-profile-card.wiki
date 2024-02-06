@@ -12,7 +12,7 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 {"id":73,"name":"Sammy",
 "prefix":"",
 "surname":"Bensink",
-"role: ["member"],
+"role": ["member"],
 "nickname":"Samara",
 "github_handle":"SamaraFellaDina",
 "website":"https://github.com/SamaraFellaDina",
