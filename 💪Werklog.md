@@ -40,3 +40,8 @@ Vandaag heb ik een workshop van Justus gekregen waarbij meer over de code werd v
 * Workshop van Justus gevolg
   * Waarbij we data hebben gefetched dmv `console.log(data)`
 * Na de workshop heb ik mijn eigen code bijgewerkt, zodat het aanpasbaar is op andermands `id`
+* Website online gezet dmv cyclick
+
+
+* Verdergewerkt aan [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node) gedocumenteerd in [Bouwen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
+* 
