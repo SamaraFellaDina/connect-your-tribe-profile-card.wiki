@@ -45,4 +45,5 @@ Vandaag heb ik een workshop van Justus gekregen waarbij meer over de code werd v
 #### Wat heb je in je wiki gedocumenteerd?
 
 #### Commits
-https://github.com/fdnd-task/connect-your-tribe-profile-card/commit/a11be5b5e4f605b8c10bcb93fc4e63f40ff1fff7
+* [`f971a52`](https://github.com/fdnd-task/connect-your-tribe-profile-card/commit/a11be5b5e4f605b8c10bcb93fc4e63f40ff1fff7
+) In het onderdeel [integreren]() vertel ik er meer over
