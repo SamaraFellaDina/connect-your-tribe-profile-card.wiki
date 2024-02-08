@@ -13,7 +13,7 @@ Welcome to the connect-your-tribe-profile-card wiki!
 * [Issues]()
 
 ## DOD
-- [ ] Je hebt je visitekaartje gemaakt met Node
-- [ ] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
-- [ ] Je kaartje is gepubliceerd via cyclic.sh
+- [x ] Je hebt je visitekaartje gemaakt met Node
+- [ x] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- [ x] Je kaartje is gepubliceerd via cyclic.sh
 - [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
