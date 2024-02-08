@@ -42,8 +42,17 @@ Vandaag heb ik een workshop van Justus gekregen waarbij meer over de code werd v
 * Verdergewerkt aan [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node) gedocumenteerd in [Bouwen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
 * Begonnen aan [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json) te documenteren
 
-#### Commits
-* [`f971a52`](https://github.com/fdnd-task/connect-your-tribe-profile-card/commit/a11be5b5e4f605b8c10bcb93fc4e63f40ff1fff7
-) In het onderdeel [integreren]() vertel ik er meer over
+### Commits
+* [`f971a52`](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/commit/a11be5b5e4f605b8c10bcb93fc4e63f40ff1fff7) In het onderdeel [integreren]() vertel ik er meer over.
 
 ## 📅07-02-23
+### Wat heb je allemaal gedaan vandaag?
+* Workshop van Justus gevolgd.
+* Ontwerp gemaakt.
+* Ontwerp toegepast op code. 
+
+### Wat heb je gedocumenteerd?
+* Ik ben verder gegaan met het documenteren van [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
+
+### Commits 
+* Ik heb meerdere commits tegelijkertijd gepushed, [hier](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/commits/main/?since=2024-02-07&until=2024-02-07) kan je alle veranderingen zien.
