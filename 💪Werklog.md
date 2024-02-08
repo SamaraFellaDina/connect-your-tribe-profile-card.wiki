@@ -5,6 +5,8 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 * Instructies gelezen
 * Instructies uitgevoerd.
 * Workshop van Justus gevolgd.
+* Gewerkt aan stap [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
+* stap [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json) Geanalyseerd.
 * Data in [https://whois.fdnd.nl/](https://whois.fdnd.nl/) geplaatst
 
 ```json
@@ -23,12 +25,6 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 "squad_id":0,
 "custom":""}}
 ```
-
-* Aan de volgende stap gewerkt
-  * [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
-  
-* Deze stappen geanalyseerd
-  * [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json)
 
 #### Wat heb je in je wiki gedocumenteerd?
 * Ik heb [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node) gedocumenteerd in [Bouwen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
