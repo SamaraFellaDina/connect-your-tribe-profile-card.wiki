@@ -42,8 +42,8 @@ Vandaag heb ik een workshop van Justus gekregen waarbij meer over de code werd v
 * Verdergewerkt aan [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node) gedocumenteerd in [Bouwen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
 * Begonnen aan [2. Visitekaartje met REST API en JSON](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#2-visitekaartje-met-rest-api-en-json) te documenteren
 
-#### Wat heb je in je wiki gedocumenteerd?
-
 #### Commits
 * [`f971a52`](https://github.com/fdnd-task/connect-your-tribe-profile-card/commit/a11be5b5e4f605b8c10bcb93fc4e63f40ff1fff7
 ) In het onderdeel [integreren]() vertel ik er meer over
+
+## 📅07-02-23
