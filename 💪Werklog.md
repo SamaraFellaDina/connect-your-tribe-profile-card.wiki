@@ -53,7 +53,13 @@ Vandaag heb ik een workshop van Justus gekregen waarbij meer over de code werd v
 
 ### Wat heb je gedocumenteerd?
 * Ik ben verder gegaan met het documenteren van [1. Visitekaartje in Node](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#1-visitekaartje-in-node)
-* Ik heb gedocumenteert hoe ik het ontwerp heb gemaakt en heb gerealiseerd bij [Ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#maken-van-een-ontwerp)
 
 ### Commits 
 * Ik heb meerdere commits tegelijkertijd gepushed, [hier](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/commits/main/?since=2024-02-07&until=2024-02-07) kan je alle veranderingen zien.
+
+
+## 📅08-02-23
+
+### Wat heb je gedocumenteerd?
+* Ik heb gedocumenteert hoe ik het ontwerp heb gemaakt en heb gerealiseerd bij [Ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#maken-van-een-ontwerp)
+
