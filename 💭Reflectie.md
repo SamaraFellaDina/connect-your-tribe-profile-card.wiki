@@ -29,7 +29,7 @@ David had een [issue](https://github.com/SamaraFellaDina/connect-your-tribe-prof
 # Schrijf welke interessante dingen je bent tegengekomen tijdens de code review 
 Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de link erbij genoteerd waar je de originele code kan vinden
 
-## Code van anderen
+## interessante code van anderen
 > Wanneer je op de naam klikt, zie je de originele code waarover ik ga vertellen.
 ### [@Koeenm](https://github.com/koeenm/connect-your-tribe-profile-card/blob/5f6aa9f2f98164a179a371c5bd0568a0cfc86766/public/style/style.css#L113)
 
@@ -54,5 +54,6 @@ function taskbar_time() {
 setInterval(taskbar_time, 1000);
 taskbar_time();
 ```
+Tijdens dat ik naar zijn website keek viel het mij al op. Echt een leuk iets dat je de tijd actief kan laten veranderen dmv het te laten baseren op de tijd van je taskbar.
 
 ## wat jij daarvan mee naar een volgende opdracht?
