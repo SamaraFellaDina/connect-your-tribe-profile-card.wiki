@@ -3,6 +3,12 @@ Na aanleiding van deze opdracht wil ik graag reflecteren en kijken wat ik kan me
 # Bekijk de feedback die je hebt gekregen op 2.4.3 en schrijf wat je de volgende keer beter kan doen.
 Voor deze opdracht werd er door een docent en een tweedejaars gekeken naar je code en wat je de volgende keer anders kan doen. Hierbij heb ik feedback gekregen van Dorien(docent) en [David](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6)(Tweedejaars).
 ## Dorien
+Dorien heeft het volgende gezegd over mijn project.
+
+_"Goede reflectie op het criterium geschreven Sammy. Ik zie wel dat je nog de analyse fase mist in je wiki. Daarnaast kleine tip met console.log definieer je niks maar output je een waarde ;)_
+
+_Qua code: Je gebruikt teveel divs. Let op structuur en semantiek. Ik zie nog wat 'spul' in je project dat je niet gebruikt zoals commented code, logo dat je niet gebruikt. Haal dit weg, dan houd je het netjes."_
+
 ### Wat ga je de volgende keer anders doen?
 
 ## David
