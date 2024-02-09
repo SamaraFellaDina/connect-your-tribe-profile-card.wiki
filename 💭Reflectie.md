@@ -1,7 +1,7 @@
 Na aanleiding van deze opdracht wil ik graag reflecteren en kijken wat ik kan meenemen naar de volgende opdrachten.
 
 # Bekijk de feedback die je hebt gekregen op 2.4.3 en schrijf wat je de volgende keer beter kan doen.
-Voor deze opdracht werd er door een docent en een tweedejaars gekeken naar je code en wat je de volgende keer anders kan doen. Hierbij heb ik feedback gekregen van Dorien(docent) en [David](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6)(Tweedejaars).
+Voor deze opdracht werd er door een docent en een tweedejaars gekeken naar je code en wat je de volgende keer anders kan doen. Hierbij heb ik feedback gekregen van Dorien(docent) en [David](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6) (Tweedejaars).
 ## Dorien
 Dorien heeft het volgende gezegd over mijn project.
 
