@@ -34,6 +34,19 @@ Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de l
 ### [@Koeenm](https://github.com/koeenm/connect-your-tribe-profile-card/blob/5f6aa9f2f98164a179a371c5bd0568a0cfc86766/public/style/style.css#L113)
 
 ### [@itsValyria](https://github.com/itsValyria/connect-your-tribe-profile-card/blob/ad2aa71d54aabaf96cb2c8eec524de6c803067c1/public/script.js#L1-L8)
+Eva heeft een interessante code gebruikt waarbij het kaartje van haar "flipped"
+
+```js
+var cards = document.querySelectorAll('.main__card--positioning');
+
+
+cards.forEach((card) => {
+  card.addEventListener('click', function() {
+    console.log(card)
+    card.classList.toggle('main__card--flip');
+  });
+});
+```
 
 ### [@BibekMA](https://github.com/BibekMA/connect-your-tribe-profile-card/blob/2728cf776335561ff348947ee8999304d662cef0/views/index.ejs#L27-L33)
 
