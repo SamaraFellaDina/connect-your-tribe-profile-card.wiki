@@ -38,5 +38,31 @@ Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de l
 ### [@BibekMA](https://github.com/BibekMA/connect-your-tribe-profile-card/blob/2728cf776335561ff348947ee8999304d662cef0/views/index.ejs#L27-L33)
 
 ### [@christoph3r3w](https://github.com/christoph3r3w/connect-your-tribe-profile-card/blob/ce1c972070c13a85f295644914ad537ffbe66b85/public/scripts/date.js#L2-L17)
+Christopher heeft hele interessante code gebruikt, waarbij er op zijn website de huidige tijd wordt weergeven
+
+```js
+const CT = document.querySelector('.current_T');
+
+
+
+
+function taskbar_time() {
+
+
+    const now = new Date();
+
+
+    const T_hour = String(now.getHours()).padStart(2, '0');
+    const T_minute = String(now.getMinutes()).padStart(2, '0'); 
+    const T_time = T_hour + ':' + T_minute;
+    CT.innerHTML = T_time;
+}
+
+
+
+
+setInterval(taskbar_time, 1000);
+taskbar_time();
+```
 
 ## wat jij daarvan mee naar een volgende opdracht?
