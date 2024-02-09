@@ -1,7 +1,7 @@
 Na aanleiding van deze opdracht wil ik graag reflecteren en kijken wat ik kan meenemen naar de volgende opdrachten.
 
 # Bekijk de feedback die je hebt gekregen op 2.4.3 en schrijf wat je de volgende keer beter kan doen.
-Voor deze opdracht werd er door een docent en een tweedejaars gekeken naar je code en wat je de volgende keer anders kan doen. Hierbij heb ik feedback gekregen van Dorien(docent) en [David](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6) (Tweedejaars).
+Voor deze opdracht werd er door een docent en een tweedejaars gekeken naar je code en wat je de volgende keer anders kan doen. Hierbij heb ik feedback gekregen van Dorien (docent) en [David](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6) (Tweedejaars).
 ## Dorien
 Dorien heeft het volgende gezegd over mijn project.
 
@@ -13,6 +13,8 @@ _Qua code: Je gebruikt teveel divs. Let op structuur en semantiek. Ik zie nog wa
 * Mijn code iets netter maken door oude code weg te halen. Die staan dan als comment in mijn code. 
 
 ![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/70b1048b-a388-4bb5-aec8-0bd16a6d7157)
+
+
 
 
 ## David
