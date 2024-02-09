@@ -1,0 +1,1 @@
+Na aanleiding van deze opdracht wil ik graag reflecteren en kijken wat ik kan meenemen naar de volgende opdrachten.
