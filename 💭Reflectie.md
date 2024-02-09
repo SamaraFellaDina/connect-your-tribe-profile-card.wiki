@@ -14,7 +14,10 @@ _Qua code: Je gebruikt teveel divs. Let op structuur en semantiek. Ik zie nog wa
 
 ![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/70b1048b-a388-4bb5-aec8-0bd16a6d7157)
 
-
+* Minder gebruik maken van divs
+  * Kijk naar een artikel over `section`, `div` en `article`.
+  * Ik doe dit nog veel te vaak, maar ik moet dus kijken naar een manier om dit minder te doen.
+* Maak de wiki meer een geheel door ook meer te schrijven in de analyse en andere pagina's waar je dit project niet naar hebt gekeken. 
 
 
 ## David
