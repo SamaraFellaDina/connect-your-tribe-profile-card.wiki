@@ -31,7 +31,31 @@ Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de l
 
 ## interessante code van anderen
 > Wanneer je op de naam klikt, zie je de originele code waarover ik ga vertellen.
+
 ### [@Koeenm](https://github.com/koeenm/connect-your-tribe-profile-card/blob/5f6aa9f2f98164a179a371c5bd0568a0cfc86766/public/style/style.css#L113)
+Koen heeft voor zijn `img` een `object-fit:cover;` gebruikt, waarbij de afmetingen van de afbeelding op een goede manier wordt aangepast. Zo stretched de afbeelding niet 
+
+```css
+  object-fit: cover; /* dit zorgt ervoor dat het plaatje niet uitgerekt word */
+```
+
+![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/91f54684-357f-44a8-9456-a1205e10cdca)
+
+Anders komt die er zo uit te zien, yikes! Zelf maakte ik geen gebruik van deze waarde. Ik deed dit:
+
+```css
+width: 10em;
+height: auto;
+```
+
+Maar daardoor is de afbeelding niet helemaal egaal, het kan dus beter zo:
+
+```css
+width: 10em;
+height: auto;
+object-fit: cover;
+```
+Zo wordt de afbeelding ook op een juiste manier geschaald en gemaskeerd.
 
 ### [@itsValyria](https://github.com/itsValyria/connect-your-tribe-profile-card/blob/ad2aa71d54aabaf96cb2c8eec524de6c803067c1/public/script.js#L1-L8)
 Eva heeft een interessante code gebruikt waarbij het kaartje van haar "flipped"
