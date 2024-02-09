@@ -10,6 +10,6 @@ Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de l
 
 ### [@itsValyria](https://github.com/itsValyria/connect-your-tribe-profile-card/blob/ad2aa71d54aabaf96cb2c8eec524de6c803067c1/public/script.js#L1-L8)
 
-### [BibekMA](https://github.com/BibekMA/connect-your-tribe-profile-card/blob/2728cf776335561ff348947ee8999304d662cef0/views/index.ejs#L27-L33)
+### [@BibekMA](https://github.com/BibekMA/connect-your-tribe-profile-card/blob/2728cf776335561ff348947ee8999304d662cef0/views/index.ejs#L27-L33)
 
 ## wat jij daarvan mee naar een volgende opdracht?
