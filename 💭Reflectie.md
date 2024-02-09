@@ -16,7 +16,7 @@ _Qua code: Je gebruikt teveel divs. Let op structuur en semantiek. Ik zie nog wa
 
 
 ## David
-David had een [issue](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6) gemaakt.
+David had een [issue](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6) gemaakt waarin hij erg positieve feedback liet zien. 
 
 ![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/21963819-f616-4ad1-b62c-9714935428a5)
 
