@@ -10,9 +10,15 @@ _"Goede reflectie op het criterium geschreven Sammy. Ik zie wel dat je nog de an
 _Qua code: Je gebruikt teveel divs. Let op structuur en semantiek. Ik zie nog wat 'spul' in je project dat je niet gebruikt zoals commented code, logo dat je niet gebruikt. Haal dit weg, dan houd je het netjes."_
 
 ### Wat ga je de volgende keer anders doen?
+* Mijn code iets netter maken door oude code weg te halen. Die staan dan als comment in mijn code. 
+
+![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/70b1048b-a388-4bb5-aec8-0bd16a6d7157)
+
 
 ## David
-### Wat ga je de volgende keer anders doen?
+David had een [issue](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/6) gemaakt.
+
+![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/21963819-f616-4ad1-b62c-9714935428a5)
 
 
 # Schrijf welke interessante dingen je bent tegengekomen tijdens de code review 
