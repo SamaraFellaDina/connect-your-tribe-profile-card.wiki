@@ -36,12 +36,13 @@ Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de l
 Koen heeft voor zijn `img` een `object-fit:cover;` gebruikt, waarbij de afmetingen van de afbeelding op een goede manier wordt aangepast. Zo stretched de afbeelding niet 
 
 ```css
-  object-fit: cover; /* dit zorgt ervoor dat het plaatje niet uitgerekt word */
+  object-fit: cover;
 ```
+
+Anders komt die er zo uit te zien, yikes! Zelf maakte ik geen gebruik van deze waarde. Ik deed dit:
 
 ![image](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/assets/144009778/91f54684-357f-44a8-9456-a1205e10cdca)
 
-Anders komt die er zo uit te zien, yikes! Zelf maakte ik geen gebruik van deze waarde. Ik deed dit:
 
 ```css
 width: 10em;
