@@ -63,3 +63,9 @@ Vandaag heb ik een workshop van Justus gekregen waarbij meer over de code werd v
 ### Wat heb je gedocumenteerd?
 * Ik heb gedocumenteert hoe ik het ontwerp heb gemaakt en heb gerealiseerd bij [Ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#maken-van-een-ontwerp)
 
+## 📅09-02-24
+### Wat heb je allemaal gedaan?
+* Feedback ontvangen
+* Issues ingeschoten
+* Beoordeeld worden door docent en tweedejaars
+* Reflecteren
