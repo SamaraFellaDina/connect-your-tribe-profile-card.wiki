@@ -6,6 +6,7 @@ Na aanleiding van deze opdracht wil ik graag reflecteren en kijken wat ik kan me
 Ik heb naar verschillende code gekeken van verschillende mensen. Ik heb ook de link erbij genoteerd waar je de originele code kan vinden
 
 ## Code van anderen
+> Wanneer je op de naam klikt, zie je de originele code waarover ik ga vertellen.
 ### [@Koeenm](https://github.com/koeenm/connect-your-tribe-profile-card/blob/5f6aa9f2f98164a179a371c5bd0568a0cfc86766/public/style/style.css#L113)
 
 ### [@itsValyria](https://github.com/itsValyria/connect-your-tribe-profile-card/blob/ad2aa71d54aabaf96cb2c8eec524de6c803067c1/public/script.js#L1-L8)
