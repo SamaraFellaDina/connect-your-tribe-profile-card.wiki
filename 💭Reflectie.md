@@ -59,7 +59,7 @@ object-fit: cover;
 Zo wordt de afbeelding ook op een juiste manier geschaald en gemaskeerd.
 
 ### [@itsValyria](https://github.com/itsValyria/connect-your-tribe-profile-card/blob/ad2aa71d54aabaf96cb2c8eec524de6c803067c1/public/script.js#L1-L8)
-Eva heeft een interessante code gebruikt waarbij het kaartje van haar "flipped"
+Eva heeft een interessante code gebruikt waarbij het kaartje van haar "flipped". Zij voegt simpelweg een `class` toe waardoor het kaartje dmv de css omdraaid. 
 
 ```js
 var cards = document.querySelectorAll('.main__card--positioning');
@@ -74,6 +74,16 @@ cards.forEach((card) => {
 ```
 
 ### [@BibekMA](https://github.com/BibekMA/connect-your-tribe-profile-card/blob/2728cf776335561ff348947ee8999304d662cef0/views/index.ejs#L27-L33)
+Bibek heeft op een andere manier de `.js` genoteerd. Hierbij gebruikt hij een andere manier van een taak noteren dan ik heb geleerd. 
+```js
+   <script>
+        let squareone = document.querySelector(".square-one");
+        
+        squareone.onclick = function () {
+          squareone.classList.toggle("active");
+        };        
+   </script>
+```
 
 ### [@christoph3r3w](https://github.com/christoph3r3w/connect-your-tribe-profile-card/blob/ce1c972070c13a85f295644914ad537ffbe66b85/public/scripts/date.js#L2-L17)
 Christopher heeft hele interessante code gebruikt, waarbij er op zijn website de huidige tijd wordt weergeven
@@ -95,3 +105,6 @@ taskbar_time();
 Tijdens dat ik naar zijn website keek viel het mij al op. Echt een leuk iets dat je de tijd actief kan laten veranderen dmv het te laten baseren op de tijd van je taskbar.
 
 ## wat jij daarvan mee naar een volgende opdracht?
+Er is verschillende code waarbij ik iets aan heb, alleen weet ik niet zeker of ik het allemaal ga gebruiken. 
+1. Ik vind het sowieso handig om `object-fit: cover;` die ik bij [koen]() zag. Deze hou ik graag in mijn achterhoofd, aangezien het voor de weergave erg goed van pas komt.
+
