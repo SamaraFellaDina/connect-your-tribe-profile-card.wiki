@@ -106,5 +106,7 @@ Tijdens dat ik naar zijn website keek viel het mij al op. Echt een leuk iets dat
 
 ## wat jij daarvan mee naar een volgende opdracht?
 Er is verschillende code waarbij ik iets aan heb, alleen weet ik niet zeker of ik het allemaal ga gebruiken. 
-1. Ik vind het sowieso handig om `object-fit: cover;` die ik bij [koen]() zag. Deze hou ik graag in mijn achterhoofd, aangezien het voor de weergave erg goed van pas komt.
+1. Ik vind het sowieso handig om `object-fit: cover;` die ik bij [Koen](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/%F0%9F%92%ADReflectie#koeenm) zag. Deze hou ik graag in mijn achterhoofd, aangezien het voor de weergave erg goed van pas komt.
+2. Misschien wil ik met de volgende opdracht ook iets flippen, of de class te veranderen. Dus is het goed om te kijken hoe [#va](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/%F0%9F%92%ADReflectie#itsvalyria) Dit heeft aangepakt in haar code.
+3. Ik vond het bijzonder hoe [Bibek](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/%F0%9F%92%ADReflectie#bibekma) zijn code had genoteerd, maar ik vind het zelf niet nodig om dit mee te nemen aangezien ik deze stappen net op een andere manier volg. Ik vind het onnodig om een andere manier te leren terwijl ik al weet hoe ik deze stappen moet navolgen
 
